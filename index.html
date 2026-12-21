@@ -3560,7 +3560,7 @@ i=0;flip=false;show()}
 function show(){const c=$('#card');
 if(!deck.length){c.innerHTML='<div class="g">該当するカードがありません</div>';$('#st').textContent='';return}
 const w=deck[i],rev=$('#mode').value==='1';
-const word=`<div class="w">${esc(hk(w.word))}</div><div class="g">${esc(hk(w.gram))}</div>`;
+const word=`<div class="w">${esc(flip?w.word:hk(w.word))}</div><div class="g">${esc(w.gram)}</div>`;
 const sen=`<ul>${w.senses.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
 const exb=w.ex?`<div class="ex">${hl(w.ex)}</div><div class="tr">${hl(w.tr)}</div>`:'';
 let h;
